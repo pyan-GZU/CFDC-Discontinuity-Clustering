@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript and Zenodo release."
+title: "CFDC: Stepwise Decoupled Correction-Fusion-Denoising Clustering for Underground Photogrammetric Discontinuities"
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+authors:
+  - family-names: "Yan"
+    given-names: "Peng"
+    email: "gs.pyan24@gzu.edu.cn"
+    orcid: "https://orcid.org/0009-0004-3356-0626"
+    affiliation: "College of Resources and Environmental Engineering, Guizhou University; Beijing Hualong Holding Group Co., Ltd."
+  - family-names: "Wang"
+    given-names: "Chen"
+    email: "cwang@gzu.edu.cn"
+    orcid: "https://orcid.org/0000-0001-9847-851X"
+    affiliation: "Mining College, Guizhou University"
+keywords:
+  - "close-range photogrammetry"
+  - "discontinuity clustering"
+  - "Terzaghi orientation bias"
+  - "bipolar Watson distribution"
+  - "rock mass characterization"

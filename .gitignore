@@ -1,0 +1,17 @@
+# MATLAB temporary & autosave files
+*.asv
+*.m~
+*.mat
+*.mex*
+
+# Generated outputs (keep source clean)
+results/*.xlsx
+outputs/figures/*.png
+outputs/figures/*.tif
+outputs/figures/*.pdf
+outputs/figures/*.svg
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
